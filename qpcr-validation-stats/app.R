@@ -286,7 +286,7 @@ ui <- dashboardPage(
       ")),
       tags$div(class = "user-tag",
                tags$strong("Diana Brito Hoyos", style="color:white; display:block; font-size:13px;"),
-               tags$strong("Ejemplo demostrativo", style="color:#90CAF9; display:block; font-size:12px;"),
+               tags$strong("Ejemplo demostrativo", style="color:#90CAF9; display:block; font-size:12px;")
       )
     )
   ),
@@ -665,8 +665,6 @@ ui <- dashboardPage(
                   "Diana Marcela Brito Hoyos"),
               div(style="font-size:15px; color:#546e7a;",
                   "Data Analyst"),
-              div(style="font-size:15px; color:#546e7a;",
-              div(style="font-size:15px; color:#546e7a;",
               br(),
               div(style="font-size:12px; color:#546e7a; border:1px solid #e0e0e0; border-radius:8px; padding:12px; display:inline-block;",
                   "Aplicación desarrollada para la validación de métodos qPCR", br(),
@@ -3374,3 +3372,4 @@ server <- function(input, output, session) {
 }
 
 shinyApp(ui = ui, server = server)
+
