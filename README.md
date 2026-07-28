@@ -14,7 +14,7 @@ Method validation under 17025/17034 requires quantitative, defensible evidence o
 
 ## Modules
 
-### 1. [`sensitivity-specificity-calculator/`](./sensitivity-specificity-calculator)
+### 1. [`sensitivity-specificity-calculator/`](./sensitivity-specificity-calculator) 🔗 [Live demo](https://lxcbd2-diana-brito.shinyapps.io/sensitivity-specificity-calculator/)
 Calculates analytical sensitivity, specificity, and overall accuracy from qualitative diagnostic classification data (true/false positives/negatives), with:
 - Wilson confidence intervals (recommended by AOAC for proportions)
 - Automated interpretation against configurable acceptance thresholds
@@ -23,7 +23,7 @@ Calculates analytical sensitivity, specificity, and overall accuracy from qualit
 
 **Standard relevance:** direct evidence of a qualitative method's diagnostic performance — a core requirement for method validation under 17025.
 
-### 2. [`qpcr-validation-stats/`](./qpcr-validation-stats)
+### 2. [`qpcr-validation-stats/`](./qpcr-validation-stats) 🔗 [Live demo](https://lxcbd2-diana-brito.shinyapps.io/qpcr-validation-stats2/)
 Statistical validation suite for qPCR-based detection/quantification methods:
 - Limit of Detection (LOD) via logistic regression on replicate dilution series
 - Intermediate precision via nested ANOVA / variance component estimation
@@ -32,7 +32,7 @@ Statistical validation suite for qPCR-based detection/quantification methods:
 
 **Standard relevance:** LOD, precision, and uncertainty are explicit validation parameters required for molecular diagnostic methods under 17025.
 
-### 3. [`taguchi-experimental-design/`](./taguchi-experimental-design)
+### 3. [`taguchi-experimental-design/`](./taguchi-experimental-design)  🔗 [Live demo](https://lxcbd2-diana-brito.shinyapps.io/taguchi-experimental-design/)
 Generates Taguchi orthogonal array experimental designs (L4 through L36, including mixed-level designs) and analyzes signal-to-noise ratios to identify optimal factor levels.
 - Automatic selection of orthogonal array based on number of factors/levels
 - Main effects and ANOVA on S/N ratios
