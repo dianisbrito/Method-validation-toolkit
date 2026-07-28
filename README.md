@@ -4,7 +4,7 @@
 
 This repository contains a set of interactive R Shiny applications built to support **statistical validation of analytical/diagnostic methods**, in the context of **ISO/IEC 17025** (General requirements for the competence of testing and calibration laboratories) and **ISO 17034** (General requirements for the competence of reference material producers).
 
-> ⚠️ **Note on data:** all example datasets used in these apps are simulated or use openly available taxonomic information. No confidential, proprietary, or institutional data is included. Any institutional branding has been removed or genericized for public portfolio purposes.
+> ⚠️ **Note on data:** all example datasets used in these apps are simulated or use openly available taxonomic information. No confidential, proprietary, or institutional data is included. 
 
 ---
 
@@ -65,4 +65,4 @@ shiny::runApp("taguchi-experimental-design")
 
 ## About the author
 
-Biologist with 12+ years of experience integrating remote sensing, advanced statistics, and scientific programming across public health, agriculture, and environmental research. See full profile on [GitHub](https://github.com/dianisbrito) · [LinkedIn](TU-LINK-AQUI).
+Biologist with 12+ years of experience integrating remote sensing, advanced statistics, and scientific programming across public health, agriculture, and environmental research. See full profile on [GitHub](https://github.com/dianisbrito/dianisbrito)
