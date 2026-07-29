@@ -64,5 +64,4 @@ shiny::runApp("taguchi-experimental-design")
 ```
 
 ## About the author
-
-Biologist with 12+ years of experience integrating remote sensing, advanced statistics, and scientific programming across public health, agriculture, and environmental research. See full profile on [GitHub](https://github.com/dianisbrito/dianisbrito)
+See full profile on [GitHub](https://github.com/dianisbrito/dianisbrito/dianisbrito)
