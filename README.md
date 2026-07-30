@@ -63,5 +63,3 @@ shiny::runApp("qpcr-validation-stats")
 shiny::runApp("taguchi-experimental-design")
 ```
 
-## About the author
-See full profile on [GitHub](https://github.com/dianisbrito/dianisbrito/dianisbrito)
